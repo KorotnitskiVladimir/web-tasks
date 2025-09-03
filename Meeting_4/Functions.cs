@@ -25,6 +25,8 @@ public class Functions
     }
     */
     
+    
+    
     public void Proccess([QueueTrigger("images")] string message, ILogger logger, 
         [Blob("original-images/{queueTrigger}", FileAccess.Read)] Stream inputImage,
         [Blob("small-images/{queueTrigger}", FileAccess.Write)] Stream outputImage)
